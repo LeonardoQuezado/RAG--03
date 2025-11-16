@@ -111,3 +111,4 @@ nano rag_ollama.py
 
 ## Formas de melhoria 2
 Adicionar mais documentos .txt na pasta
+# RAG--03
